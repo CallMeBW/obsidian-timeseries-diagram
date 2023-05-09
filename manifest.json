@@ -1,0 +1,9 @@
+{
+	"id": "obsidian-timeseries-diagram",
+	"name": "Timeseries",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Draws timeseries diagrams",
+	"author": "Brian Wirth",
+	"isDesktopOnly": false
+}

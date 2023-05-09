@@ -1,0 +1,10 @@
+version: "3"
+
+services:
+  dev:
+    build: .
+    volumes:
+      - .:/usr/src/app
+    tty: true
+    environment:
+      NODE_ENV: development
